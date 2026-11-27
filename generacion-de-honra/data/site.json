@@ -1,0 +1,97 @@
+{
+  "general": {
+    "whatsapp": "524426439273",
+    "whatsappMensaje": "Hola, quiero conocer más de Generación de Honra",
+    "email": "contacto@generaciondehonra.com",
+    "direccion": "Paricutín # 208-A, frente al Mercado Satélite, Querétaro, Qro.",
+    "horarioPie": "Dom 10:30 a.m. · Jue 8:00 p.m.",
+    "facebook": "https://www.facebook.com/generaciondehonraqro",
+    "youtube": "https://www.youtube.com/@generaciondehonra",
+    "instagram": "https://www.instagram.com/generaciondehonra",
+    "tiktok": "https://www.tiktok.com/@generacion.honra"
+  },
+  "enVivo": {
+    "activo": false,
+    "youtube": "https://www.youtube.com/@generaciondehonra",
+    "facebook": "https://www.facebook.com/generaciondehonraqro/live/",
+    "mensaje": "Próxima transmisión: domingo 10:30 a.m. y jueves 8:00 p.m."
+  },
+  "portada": {
+    "kicker": "Iglesia cristiana · Querétaro · Familia · Propósito",
+    "linea1": "GENERACIÓN",
+    "linea2": "DE HONRA",
+    "versiculo": "«A los que me honran, yo los honraré»",
+    "referencia": "— 1 Samuel 2:30",
+    "imagenes": [
+      "img/adora1.jpg",
+      "img/adora2.jpg",
+      "img/adora3.jpg",
+      "img/adora4.jpg",
+      "img/adora5.jpg"
+    ]
+  },
+  "horarios": [
+    {
+      "dia": "Domingo",
+      "detalle": "Culto general",
+      "hora": "10:30 a.m."
+    },
+    {
+      "dia": "Jueves",
+      "detalle": "Oración",
+      "hora": "8:00 p.m."
+    },
+    {
+      "dia": "",
+      "detalle": "Mujeres",
+      "hora": ""
+    },
+    {
+      "dia": "",
+      "detalle": "Varones",
+      "hora": ""
+    },
+    {
+      "dia": "",
+      "detalle": "Eventos especiales",
+      "hora": ""
+    }
+  ],
+  "videos": [
+    {
+      "tipo": "youtube",
+      "icono": "youtube",
+      "url": "https://www.youtube.com/watch?v=03oI1tGmxIk&t=1743s",
+      "titulo": "Dos caminos",
+      "meta": "Generación de Honra · Videos"
+    },
+    {
+      "tipo": "youtube",
+      "icono": "youtube",
+      "url": "https://www.youtube.com/watch?v=Qj58alzyj1U&t=29s",
+      "titulo": "No te acostumbres a vivir apagado",
+      "meta": "Generación de Honra · Videos"
+    },
+    {
+      "tipo": "youtube",
+      "icono": "youtube",
+      "url": "https://www.youtube.com/watch?v=N7lS8WdLAOA&t=50s",
+      "titulo": "01/11/2026",
+      "meta": "GH Music · Adoración"
+    },
+    {
+      "tipo": "youtube",
+      "icono": "youtube",
+      "url": "https://www.youtube.com/watch?v=axAK8njNQlU&t=40s",
+      "titulo": "Una fe extraordinaria",
+      "meta": "Abner Chi"
+    },
+    {
+      "tipo": "youtube",
+      "icono": "youtube",
+      "url": "https://www.youtube.com/watch?v=rxwVElvCkl4",
+      "titulo": "12/07/2026",
+      "meta": "GH Music - Adoración"
+    }
+  ]
+}
