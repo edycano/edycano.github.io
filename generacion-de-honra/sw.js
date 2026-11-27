@@ -1,49 +1,47 @@
 /* =====================================================
    SERVICE WORKER — Generación de Honra (PWA)
-   Cachea la landing, el texto de la Biblia y los iconos
-   para que funcione instalada y sin conexión.
+   Generado automáticamente por vite.config.js.
+   No editar a mano: editar sw.template.js.
    ===================================================== */
 
-var CACHE = 'generacion-honra-v48';
-var V = '47';
+var CACHE = 'generacion-honra-4799482';
+var V = '4799482';
 
-/* Las versiones ?v= evitan que el caché HTTP sirva archivos viejos
-   mientras se instala el service worker nuevo. claveCache() las quita
-   después, así que todo se guarda con su URL limpia. */
 var PRECACHE = [
-  './?v=' + V,
-  'index.html?v=' + V,
-  'manifest.webmanifest?v=' + V,
-  'css/styles.css?v=38',
-  'js/contenido.js?v=7',
-  'js/versiculo.js?v=2',
-  'js/biblia.js?v=14',
-  'js/main.js?v=17',
-  'js/trivia.js?v=3',
+  './?v=4799482',
+  'index.html?v=4799482',
+  'manifest.webmanifest?v=4799482',
+  'assets/adora1.DmcsXqYx.jpg?v=4799482',
+  'assets/adora2.CzbhY5jc.jpg?v=4799482',
+  'assets/adora3.BUxuH62w.jpg?v=4799482',
+  'assets/adora4.DQN3gyRg.jpg?v=4799482',
+  'assets/adora5.L1fo13nq.jpg?v=4799482',
+  'assets/app.DLKtfwoZ.js?v=4799482',
+  'assets/apple-touch-icon.C-zw0gNx.png?v=4799482',
+  'assets/icon-192.CFD10wMr.png?v=4799482',
+  'assets/index.BIDgggJM.css?v=4799482',
+  'assets/manifest.8Jpgdbjn.webmanifest?v=4799482',
   'data/trivia.json',
-  'data/site.json?v=' + V,
-  'data/audio.json?v=' + V,
-  'data/audiolibros.json?v=' + V,
-  'data/biblia-rv1960.json?v=' + V,
-  'img/logo-gh.jpg',
-  'img/adora1.jpg',
-  'img/adora2.jpg',
-  'img/adora3.jpg',
-  'img/adora4.jpg',
-  'img/adora5.jpg',
-  'img/social-facebook.svg',
-  'img/social-tiktok.svg',
-  'img/social-youtube.svg',
-  'img/social-instagram.svg',
-  'img/icon-192.png',
-  'img/icon-512.png',
-  'img/icon-maskable-512.png',
-  'img/apple-touch-icon.png'
+  'data/site.json?v=4799482',
+  'data/audio.json?v=4799482',
+  'data/audiolibros.json?v=4799482',
+  'data/biblia-rv1960.json?v=4799482',
+  'img/logo-gh.jpg?v=4799482',
+  'img/adora1.jpg?v=4799482',
+  'img/adora2.jpg?v=4799482',
+  'img/adora3.jpg?v=4799482',
+  'img/adora4.jpg?v=4799482',
+  'img/adora5.jpg?v=4799482',
+  'img/social-facebook.svg?v=4799482',
+  'img/social-tiktok.svg?v=4799482',
+  'img/social-youtube.svg?v=4799482',
+  'img/social-instagram.svg?v=4799482',
+  'img/icon-192.png?v=4799482',
+  'img/icon-512.png?v=4799482',
+  'img/icon-maskable-512.png?v=4799482',
+  'img/apple-touch-icon.png?v=4799482'
 ];
 
-// Conserva ?v= para que cada versión de un archivo tenga su propia entrada.
-// Así un cambio de versión siempre descarga el archivo nuevo, aunque el service
-// worker anterior siga controlando la página mientras se instala el nuevo.
 function claveCache(url) {
   var u = new URL(url, self.location.href);
   var v = u.searchParams.get('v');
@@ -52,7 +50,6 @@ function claveCache(url) {
   return u.href;
 }
 
-// Los JSON editables se leen siempre de la red: su clave no depende de la versión.
 var SITE_KEY = new URL('data/site.json', self.location.href).href;
 var TRIVIA_KEY = new URL('data/trivia.json', self.location.href).href;
 
@@ -75,8 +72,6 @@ self.addEventListener('activate', function (event) {
         return Promise.all(nombres.filter(function (n) { return n !== CACHE; })
           .map(function (n) { return caches.delete(n); }));
       })
-      // El service worker anterior pudo servir archivos viejos durante la
-      // instalación. Aquí, ya sin él, se refrescan todos desde la red.
       .then(function () { return caches.open(CACHE); })
       .then(function (cache) {
         return Promise.all(PRECACHE.map(function (u) {
@@ -95,15 +90,10 @@ self.addEventListener('fetch', function (event) {
 
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  // El panel de administración nunca se guarda en caché ni se sirve offline.
-  // Así no puede filtrarse si antes se abrió desde la red local.
   if (/\/admin\.html$/.test(url.pathname)) return;
   if (url.pathname.indexOf('/api/') === 0) return;
-  // Los audiolibros completos pesan varios GB: nunca se guardan en caché.
   if (url.pathname.indexOf('/audio/') === 0) return;
 
-  // Las preguntas de la trivia también se refrescan solas; la copia en caché
-  // solo sirve cuando no hay conexión.
   if (/\/data\/trivia\.json$/.test(url.pathname)) {
     event.respondWith(
       fetch(req).then(function (res) {
@@ -119,8 +109,6 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  // data/site.json cambia desde el panel: siempre se lee de la red.
-  // La copia en caché solo se usa si no hay conexión.
   if (/\/data\/site\.json$/.test(url.pathname)) {
     event.respondWith(
       fetch(req).then(function (res) {
@@ -147,7 +135,6 @@ self.addEventListener('fetch', function (event) {
             caches.open(CACHE).then(function (c) { c.put(clave, copia); });
             return res;
           }
-          // Respuestas de error (por ejemplo 502 sin servidor) también caen al caché.
           return caches.match(clave).then(function (r) {
             return r || caches.match(claveCache('index.html')) || res;
           });
