@@ -17,6 +17,7 @@
     "mensaje": "Próxima transmisión: domingo 10:30 a.m. y jueves 8:00 p.m."
   },
   "radio": {
+    "visible": false,
     "activo": false,
     "stream": "",
     "nombre": "Generación de Honra Radio",
