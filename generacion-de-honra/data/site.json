@@ -16,6 +16,14 @@
     "facebook": "https://www.facebook.com/generaciondehonraqro/live/",
     "mensaje": "Próxima transmisión: domingo 10:30 a.m. y jueves 8:00 p.m."
   },
+  "radio": {
+    "activo": false,
+    "stream": "",
+    "nombre": "Generación de Honra Radio",
+    "ahora": "",
+    "mensaje": "Próxima transmisión: domingo 10:30 a.m. y jueves 8:00 p.m."
+  },
+  "podcasts": [],
   "portada": {
     "kicker": "Iglesia cristiana · Querétaro · Familia · Propósito",
     "linea1": "GENERACIÓN",
