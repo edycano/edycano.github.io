@@ -15,121 +15,221 @@
       "preguntas": [
         {
           "pregunta": "¿Quién creó los cielos y la tierra?",
-          "opciones": ["Adán", "Dios", "Noé", "Moisés"],
+          "opciones": [
+            "Adán",
+            "Dios",
+            "Noé",
+            "Moisés"
+          ],
           "respuesta": 1,
           "referencia": "Génesis 1:1"
         },
         {
           "pregunta": "¿Cómo se llama el primer libro de la Biblia?",
-          "opciones": ["Génesis", "Éxodo", "Salmos", "Mateo"],
+          "opciones": [
+            "Génesis",
+            "Éxodo",
+            "Salmos",
+            "Mateo"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 1:1"
         },
         {
           "pregunta": "¿Quién construyó el arca?",
-          "opciones": ["David", "Salomón", "Noé", "Pedro"],
+          "opciones": [
+            "David",
+            "Salomón",
+            "Noé",
+            "Pedro"
+          ],
           "respuesta": 2,
           "referencia": "Génesis 6:14"
         },
         {
           "pregunta": "¿Qué usó David para vencer a Goliat?",
-          "opciones": ["Una espada", "Un arco", "Una lanza", "Una honda"],
+          "opciones": [
+            "Una espada",
+            "Un arco",
+            "Una lanza",
+            "Una honda"
+          ],
           "respuesta": 3,
           "referencia": "1 Samuel 17:50"
         },
         {
           "pregunta": "¿En qué ciudad nació Jesús?",
-          "opciones": ["Nazaret", "Belén", "Jerusalén", "Capernaúm"],
+          "opciones": [
+            "Nazaret",
+            "Belén",
+            "Jerusalén",
+            "Capernaúm"
+          ],
           "respuesta": 1,
           "referencia": "Mateo 2:1"
         },
         {
           "pregunta": "¿Cuántos discípulos tuvo Jesús?",
-          "opciones": ["7", "10", "12", "40"],
+          "opciones": [
+            "7",
+            "10",
+            "12",
+            "40"
+          ],
           "respuesta": 2,
           "referencia": "Mateo 10:1"
         },
         {
           "pregunta": "¿Quién fue la primera mujer?",
-          "opciones": ["Sara", "Raquel", "María", "Eva"],
+          "opciones": [
+            "Sara",
+            "Raquel",
+            "María",
+            "Eva"
+          ],
           "respuesta": 3,
           "referencia": "Génesis 2:22"
         },
         {
           "pregunta": "¿Qué animal engañó a Eva en el huerto?",
-          "opciones": ["La serpiente", "El león", "El cuervo", "La paloma"],
+          "opciones": [
+            "La serpiente",
+            "El león",
+            "El cuervo",
+            "La paloma"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 3:1"
         },
         {
           "pregunta": "¿Quién fue el primer hombre?",
-          "opciones": ["Adán", "Noé", "Moisés", "David"],
+          "opciones": [
+            "Adán",
+            "Noé",
+            "Moisés",
+            "David"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 2:7"
         },
         {
           "pregunta": "¿Qué hizo Dios en el séptimo día?",
-          "opciones": ["Descansó y lo bendijo", "Creó a Adán", "Hizo llover", "Construyó el arca"],
+          "opciones": [
+            "Descansó y lo bendijo",
+            "Creó a Adán",
+            "Hizo llover",
+            "Construyó el arca"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 2:2-3"
         },
         {
           "pregunta": "¿Qué señal puso Dios en las nubes después del diluvio?",
-          "opciones": ["El arcoíris", "Una columna de nube", "Una estrella", "Un viento fuerte"],
+          "opciones": [
+            "El arcoíris",
+            "Una columna de nube",
+            "Una estrella",
+            "Un viento fuerte"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 9:13"
         },
         {
           "pregunta": "¿Cuántos mandamientos entregó Dios a Moisés?",
-          "opciones": ["Cinco", "Diez", "Doce", "Cuarenta"],
+          "opciones": [
+            "Cinco",
+            "Diez",
+            "Doce",
+            "Cuarenta"
+          ],
           "respuesta": 1,
           "referencia": "Éxodo 20:1-17"
         },
         {
           "pregunta": "¿Quién bautizó a Jesús en el río Jordán?",
-          "opciones": ["Juan el Bautista", "Pedro", "Pablo", "María"],
+          "opciones": [
+            "Juan el Bautista",
+            "Pedro",
+            "Pablo",
+            "María"
+          ],
           "respuesta": 0,
           "referencia": "Mateo 3:13-17"
         },
         {
           "pregunta": "¿Cuántos evangelios tiene el Nuevo Testamento?",
-          "opciones": ["Dos", "Tres", "Cuatro", "Seis"],
+          "opciones": [
+            "Dos",
+            "Tres",
+            "Cuatro",
+            "Seis"
+          ],
           "respuesta": 2,
           "referencia": "Nuevo Testamento"
         },
         {
           "pregunta": "¿Cuál es el último libro de la Biblia?",
-          "opciones": ["Hechos", "Romanos", "Judas", "Apocalipsis"],
+          "opciones": [
+            "Hechos",
+            "Romanos",
+            "Judas",
+            "Apocalipsis"
+          ],
           "respuesta": 3,
           "referencia": "Apocalipsis 22:21"
         },
         {
           "pregunta": "¿Cuántos panes usó Jesús para alimentar a cinco mil personas?",
-          "opciones": ["Dos", "Tres", "Cinco", "Siete"],
+          "opciones": [
+            "Dos",
+            "Tres",
+            "Cinco",
+            "Siete"
+          ],
           "respuesta": 2,
           "referencia": "Marcos 6:38-44"
         },
         {
           "pregunta": "¿A quién resucitó Jesús en Betania?",
-          "opciones": ["Lázaro", "Mateo", "Nicodemo", "Bartimeo"],
+          "opciones": [
+            "Lázaro",
+            "Mateo",
+            "Nicodemo",
+            "Bartimeo"
+          ],
           "respuesta": 0,
           "referencia": "Juan 11:43-44"
         },
         {
           "pregunta": "¿En qué día resucitó Jesús?",
-          "opciones": ["Al primer día", "Al segundo día", "Al tercer día", "A los cuarenta días"],
+          "opciones": [
+            "Al primer día",
+            "Al segundo día",
+            "Al tercer día",
+            "A los cuarenta días"
+          ],
           "respuesta": 2,
           "referencia": "1 Corintios 15:4"
         },
         {
           "pregunta": "¿Cómo se llamaba la madre de Jesús?",
-          "opciones": ["María", "Ana", "Isabel", "Marta"],
+          "opciones": [
+            "María",
+            "Ana",
+            "Isabel",
+            "Marta"
+          ],
           "respuesta": 0,
           "referencia": "Lucas 1:26-31"
         },
         {
           "pregunta": "¿Qué río cruzó el pueblo de Israel para entrar a Canaán?",
-          "opciones": ["Nilo", "Éufrates", "Jordán", "Tigris"],
+          "opciones": [
+            "Nilo",
+            "Éufrates",
+            "Jordán",
+            "Tigris"
+          ],
           "respuesta": 2,
           "referencia": "Josué 3:14-17"
         }
@@ -142,121 +242,221 @@
       "preguntas": [
         {
           "pregunta": "¿Quién fue conocido como el rey más sabio?",
-          "opciones": ["David", "Salomón", "Saúl", "Ezequías"],
+          "opciones": [
+            "David",
+            "Salomón",
+            "Saúl",
+            "Ezequías"
+          ],
           "respuesta": 1,
           "referencia": "1 Reyes 3:12"
         },
         {
           "pregunta": "¿Cuántos días estuvo Jonás dentro del pez?",
-          "opciones": ["Uno", "Dos", "Tres", "Cuarenta"],
+          "opciones": [
+            "Uno",
+            "Dos",
+            "Tres",
+            "Cuarenta"
+          ],
           "respuesta": 2,
           "referencia": "Jonás 1:17"
         },
         {
           "pregunta": "¿A quién lanzaron a la cueva de los leones?",
-          "opciones": ["Daniel", "Elías", "Jeremías", "Isaías"],
+          "opciones": [
+            "Daniel",
+            "Elías",
+            "Jeremías",
+            "Isaías"
+          ],
           "respuesta": 0,
           "referencia": "Daniel 6"
         },
         {
           "pregunta": "¿Quién negó a Jesús tres veces?",
-          "opciones": ["Juan", "Pedro", "Mateo", "Tomás"],
+          "opciones": [
+            "Juan",
+            "Pedro",
+            "Mateo",
+            "Tomás"
+          ],
           "respuesta": 1,
           "referencia": "Mateo 26:75"
         },
         {
           "pregunta": "¿Cómo se llamaba el hermano de Moisés?",
-          "opciones": ["Aarón", "Josué", "Caleb", "Miriam"],
+          "opciones": [
+            "Aarón",
+            "Josué",
+            "Caleb",
+            "Miriam"
+          ],
           "respuesta": 0,
           "referencia": "Éxodo 4:14"
         },
         {
           "pregunta": "¿Qué ciudad fue destruida con fuego y azufre?",
-          "opciones": ["Sodoma", "Jericó", "Nínive", "Babel"],
+          "opciones": [
+            "Sodoma",
+            "Jericó",
+            "Nínive",
+            "Babel"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 19:24"
         },
         {
           "pregunta": "¿Quién escribió la mayor parte de los Salmos?",
-          "opciones": ["Moisés", "David", "Salomón", "Asaf"],
+          "opciones": [
+            "Moisés",
+            "David",
+            "Salomón",
+            "Asaf"
+          ],
           "respuesta": 1,
           "referencia": "Libro de los Salmos"
         },
         {
           "pregunta": "¿Cuántas plagas envió Dios a Egipto?",
-          "opciones": ["Siete", "Nueve", "Diez", "Doce"],
+          "opciones": [
+            "Siete",
+            "Nueve",
+            "Diez",
+            "Doce"
+          ],
           "respuesta": 2,
           "referencia": "Éxodo 7-12"
         },
         {
           "pregunta": "¿Quién sucedió a Moisés al frente del pueblo?",
-          "opciones": ["Josué", "Caleb", "Aarón", "Gedeón"],
+          "opciones": [
+            "Josué",
+            "Caleb",
+            "Aarón",
+            "Gedeón"
+          ],
           "respuesta": 0,
           "referencia": "Josué 1:1"
         },
         {
           "pregunta": "¿Cuántos años tenía Jesús cuando lo hallaron en el templo?",
-          "opciones": ["8", "10", "12", "15"],
+          "opciones": [
+            "8",
+            "10",
+            "12",
+            "15"
+          ],
           "respuesta": 2,
           "referencia": "Lucas 2:42"
         },
         {
           "pregunta": "¿Quién fue el primer rey de Israel?",
-          "opciones": ["Saúl", "David", "Salomón", "Gedeón"],
+          "opciones": [
+            "Saúl",
+            "David",
+            "Salomón",
+            "Gedeón"
+          ],
           "respuesta": 0,
           "referencia": "1 Samuel 10:24"
         },
         {
           "pregunta": "¿Cómo se llamaba el padre de David?",
-          "opciones": ["Isaí", "Jonatán", "Absalón", "Betsalel"],
+          "opciones": [
+            "Isaí",
+            "Jonatán",
+            "Absalón",
+            "Betsalel"
+          ],
           "respuesta": 0,
           "referencia": "1 Samuel 16:1"
         },
         {
           "pregunta": "¿Qué profeta oró y llovió después de tres años de sequía?",
-          "opciones": ["Elías", "Eliseo", "Isaías", "Jeremías"],
+          "opciones": [
+            "Elías",
+            "Eliseo",
+            "Isaías",
+            "Jeremías"
+          ],
           "respuesta": 0,
           "referencia": "1 Reyes 18:41-45"
         },
         {
           "pregunta": "¿Quién interpretó los sueños del faraón?",
-          "opciones": ["José", "Benjamín", "Judá", "Leví"],
+          "opciones": [
+            "José",
+            "Benjamín",
+            "Judá",
+            "Leví"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 41:25-32"
         },
         {
           "pregunta": "¿Quién vigiló el cesto de Moisés en el río?",
-          "opciones": ["Miriam", "Aarón", "María", "Débora"],
+          "opciones": [
+            "Miriam",
+            "Aarón",
+            "María",
+            "Débora"
+          ],
           "respuesta": 0,
           "referencia": "Éxodo 2:4-10"
         },
         {
           "pregunta": "¿Quién clavó una estaca en la tienda de Sisera?",
-          "opciones": ["Jael", "Débora", "Rut", "Ester"],
+          "opciones": [
+            "Jael",
+            "Débora",
+            "Rut",
+            "Ester"
+          ],
           "respuesta": 0,
           "referencia": "Jueces 4:21"
         },
         {
           "pregunta": "¿Qué juez venció a los madianitas con trescientos hombres?",
-          "opciones": ["Gedeón", "Sansón", "Jefté", "Samuel"],
+          "opciones": [
+            "Gedeón",
+            "Sansón",
+            "Jefté",
+            "Samuel"
+          ],
           "respuesta": 0,
           "referencia": "Jueces 7:7"
         },
         {
           "pregunta": "¿A qué ciudad envió Dios a Jonás a predicar?",
-          "opciones": ["Nínive", "Babilonia", "Tiro", "Sodoma"],
+          "opciones": [
+            "Nínive",
+            "Babilonia",
+            "Tiro",
+            "Sodoma"
+          ],
           "respuesta": 0,
           "referencia": "Jonás 1:2"
         },
         {
           "pregunta": "¿Cómo se llamaba el hijo de Abraham ofrecido en el monte?",
-          "opciones": ["Isaac", "Ismael", "Jacob", "José"],
+          "opciones": [
+            "Isaac",
+            "Ismael",
+            "Jacob",
+            "José"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 22:2"
         },
         {
           "pregunta": "¿Quién fue la esposa de Isaac?",
-          "opciones": ["Rebeca", "Sara", "Raquel", "Lea"],
+          "opciones": [
+            "Rebeca",
+            "Sara",
+            "Raquel",
+            "Lea"
+          ],
           "respuesta": 0,
           "referencia": "Génesis 24:67"
         }
@@ -270,121 +470,221 @@
       "preguntas": [
         {
           "pregunta": "¿Quién fue el primer mártir cristiano?",
-          "opciones": ["Esteban", "Pedro", "Pablo", "Juan"],
+          "opciones": [
+            "Esteban",
+            "Pedro",
+            "Pablo",
+            "Juan"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 7"
         },
         {
           "pregunta": "¿Qué ángel anunció a María el nacimiento de Jesús?",
-          "opciones": ["Miguel", "Gabriel", "Rafael", "Uriel"],
+          "opciones": [
+            "Miguel",
+            "Gabriel",
+            "Rafael",
+            "Uriel"
+          ],
           "respuesta": 1,
           "referencia": "Lucas 1:26"
         },
         {
           "pregunta": "¿Quién escribió el libro del Apocalipsis?",
-          "opciones": ["Pedro", "Pablo", "Juan", "Mateo"],
+          "opciones": [
+            "Pedro",
+            "Pablo",
+            "Juan",
+            "Mateo"
+          ],
           "respuesta": 2,
           "referencia": "Apocalipsis 1:1"
         },
         {
           "pregunta": "¿Cuántos libros tiene el Nuevo Testamento?",
-          "opciones": ["27", "29", "39", "66"],
+          "opciones": [
+            "27",
+            "29",
+            "39",
+            "66"
+          ],
           "respuesta": 0,
           "referencia": "Nuevo Testamento"
         },
         {
           "pregunta": "¿Qué rey mandó adorar la estatua de oro en Babilonia?",
-          "opciones": ["Darío", "Nabucodonosor", "Ciro", "Belsasar"],
+          "opciones": [
+            "Darío",
+            "Nabucodonosor",
+            "Ciro",
+            "Belsasar"
+          ],
           "respuesta": 1,
           "referencia": "Daniel 3"
         },
         {
           "pregunta": "¿Cómo se llamaba el discípulo a quien Jesús amaba?",
-          "opciones": ["Tomás", "Felipe", "Juan", "Andrés"],
+          "opciones": [
+            "Tomás",
+            "Felipe",
+            "Juan",
+            "Andrés"
+          ],
           "respuesta": 2,
           "referencia": "Juan 13:23"
         },
         {
           "pregunta": "¿Quién fue el procurador romano que sentenció a Jesús?",
-          "opciones": ["Herodes", "Pilato", "César", "Félix"],
+          "opciones": [
+            "Herodes",
+            "Pilato",
+            "César",
+            "Félix"
+          ],
           "respuesta": 1,
           "referencia": "Mateo 27:26"
         },
         {
           "pregunta": "¿Quién era el sumo sacerdote que buscaba condenar a Jesús?",
-          "opciones": ["Anás", "Caifás", "Gamaliel", "Nicodemo"],
+          "opciones": [
+            "Anás",
+            "Caifás",
+            "Gamaliel",
+            "Nicodemo"
+          ],
           "respuesta": 1,
           "referencia": "Juan 11:49-50"
         },
         {
           "pregunta": "¿En qué ciudad tuvo Pablo la visión del varón macedonio?",
-          "opciones": ["Troas", "Corinto", "Éfeso", "Filipos"],
+          "opciones": [
+            "Troas",
+            "Corinto",
+            "Éfeso",
+            "Filipos"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 16:8-10"
         },
         {
           "pregunta": "¿Cuál fue la primera ciudad que cayó en la conquista de Canaán?",
-          "opciones": ["Jericó", "Ai", "Hazor", "Gibeón"],
+          "opciones": [
+            "Jericó",
+            "Ai",
+            "Hazor",
+            "Gibeón"
+          ],
           "respuesta": 0,
           "referencia": "Josué 6:20"
         },
         {
           "pregunta": "¿Qué sumo sacerdote halló el libro de la Ley en el templo?",
-          "opciones": ["Hilcías", "Safán", "Jeremías", "Baruc"],
+          "opciones": [
+            "Hilcías",
+            "Safán",
+            "Jeremías",
+            "Baruc"
+          ],
           "respuesta": 0,
           "referencia": "2 Reyes 22:8"
         },
         {
           "pregunta": "¿Cuántos años duró el destierro de Israel en Babilonia?",
-          "opciones": ["40", "50", "70", "100"],
+          "opciones": [
+            "40",
+            "50",
+            "70",
+            "100"
+          ],
           "respuesta": 2,
           "referencia": "Jeremías 25:11-12"
         },
         {
           "pregunta": "¿A quién anunció el ángel Gabriel el nacimiento de Juan el Bautista?",
-          "opciones": ["Zacarías", "Elisabet", "Ana", "Simeón"],
+          "opciones": [
+            "Zacarías",
+            "Elisabet",
+            "Ana",
+            "Simeón"
+          ],
           "respuesta": 0,
           "referencia": "Lucas 1:11-13"
         },
         {
           "pregunta": "¿Qué rey mandó matar a los niños varones en Belén?",
-          "opciones": ["Pilato", "Herodes el Grande", "César Augusto", "Antípater"],
+          "opciones": [
+            "Pilato",
+            "Herodes el Grande",
+            "César Augusto",
+            "Antípater"
+          ],
           "respuesta": 1,
           "referencia": "Mateo 2:16"
         },
         {
           "pregunta": "¿Qué fariseo visitó a Jesús de noche?",
-          "opciones": ["Nicodemo", "Gamaliel", "Caifás", "Anás"],
+          "opciones": [
+            "Nicodemo",
+            "Gamaliel",
+            "Caifás",
+            "Anás"
+          ],
           "respuesta": 0,
           "referencia": "Juan 3:1-2"
         },
         {
           "pregunta": "¿Qué evangelio comienza con «En el principio era el Verbo»?",
-          "opciones": ["Mateo", "Marcos", "Lucas", "Juan"],
+          "opciones": [
+            "Mateo",
+            "Marcos",
+            "Lucas",
+            "Juan"
+          ],
           "respuesta": 3,
           "referencia": "Juan 1:1"
         },
         {
           "pregunta": "¿En qué lago calmó Jesús la tormenta?",
-          "opciones": ["Mar Muerto", "Lago de Galilea", "Mar Rojo", "Río Jordán"],
+          "opciones": [
+            "Mar Muerto",
+            "Lago de Galilea",
+            "Mar Rojo",
+            "Río Jordán"
+          ],
           "respuesta": 1,
           "referencia": "Marcos 4:35-41"
         },
         {
           "pregunta": "¿Cuál era el oficio de Aquila y Priscila?",
-          "opciones": ["Hacedores de tiendas", "Pescadores", "Sacerdotes", "Soldados"],
+          "opciones": [
+            "Hacedores de tiendas",
+            "Pescadores",
+            "Sacerdotes",
+            "Soldados"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 18:3"
         },
         {
           "pregunta": "¿Qué discípulo dudó de la resurrección hasta ver a Jesús?",
-          "opciones": ["Tomás", "Felipe", "Andrés", "Bartolomé"],
+          "opciones": [
+            "Tomás",
+            "Felipe",
+            "Andrés",
+            "Bartolomé"
+          ],
           "respuesta": 0,
           "referencia": "Juan 20:24-29"
         },
         {
           "pregunta": "¿Cuántas horas estuvo Jesús en la cruz, de la sexta a la novena?",
-          "opciones": ["Una", "Tres", "Seis", "Nueve"],
+          "opciones": [
+            "Una",
+            "Tres",
+            "Seis",
+            "Nueve"
+          ],
           "respuesta": 1,
           "referencia": "Marcos 15:33"
         }
@@ -398,123 +698,1202 @@
       "preguntas": [
         {
           "pregunta": "¿Qué apóstol fue elegido para reemplazar a Judas Iscariote?",
-          "opciones": ["Matías", "Barnabé", "Silas", "Tito"],
+          "opciones": [
+            "Matías",
+            "Barnabé",
+            "Silas",
+            "Tito"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 1:26"
         },
         {
           "pregunta": "¿Cómo se llamaba la madre de Timoteo?",
-          "opciones": ["Eunice", "Loida", "Priscila", "Dorcas"],
+          "opciones": [
+            "Eunice",
+            "Loida",
+            "Priscila",
+            "Dorcas"
+          ],
           "respuesta": 0,
           "referencia": "2 Timoteo 1:5"
         },
         {
           "pregunta": "¿En qué ciudad nació el apóstol Pablo?",
-          "opciones": ["Tarso", "Damasco", "Antioquía", "Atenas"],
+          "opciones": [
+            "Tarso",
+            "Damasco",
+            "Antioquía",
+            "Atenas"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 21:39"
         },
         {
           "pregunta": "¿Cuántos años reinó Salomón en Jerusalén?",
-          "opciones": ["20", "30", "40", "50"],
+          "opciones": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
           "respuesta": 2,
           "referencia": "1 Reyes 11:42"
         },
         {
           "pregunta": "¿Qué profeta fue rescatado de una cisterna por Ebed-Melec?",
-          "opciones": ["Jeremías", "Isaías", "Ezequiel", "Daniel"],
+          "opciones": [
+            "Jeremías",
+            "Isaías",
+            "Ezequiel",
+            "Daniel"
+          ],
           "respuesta": 0,
           "referencia": "Jeremías 38:6-13"
         },
         {
           "pregunta": "¿Cómo apodó Jesús a Santiago y a Juan?",
-          "opciones": ["Hijos del trueno", "Hijos de la luz", "Pescadores de hombres", "Columnas de la fe"],
+          "opciones": [
+            "Hijos del trueno",
+            "Hijos de la luz",
+            "Pescadores de hombres",
+            "Columnas de la fe"
+          ],
           "respuesta": 0,
           "referencia": "Marcos 3:17"
         },
         {
           "pregunta": "¿Qué número identifica a la bestia en Apocalipsis 13?",
-          "opciones": ["616", "666", "777", "1000"],
+          "opciones": [
+            "616",
+            "666",
+            "777",
+            "1000"
+          ],
           "respuesta": 1,
           "referencia": "Apocalipsis 13:18"
         },
         {
           "pregunta": "¿Quién fue el centurión romano bautizado por Pedro?",
-          "opciones": ["Cornelio", "Julio", "Longino", "Pablo"],
+          "opciones": [
+            "Cornelio",
+            "Julio",
+            "Longino",
+            "Pablo"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 10"
         },
         {
           "pregunta": "¿Cuál fue el primer milagro de Jesús en Caná de Galilea?",
-          "opciones": ["Agua convertida en vino", "Curar a un leproso", "Multiplicar los panes", "Caminar sobre el agua"],
+          "opciones": [
+            "Agua convertida en vino",
+            "Curar a un leproso",
+            "Multiplicar los panes",
+            "Caminar sobre el agua"
+          ],
           "respuesta": 0,
           "referencia": "Juan 2:1-11"
         },
         {
           "pregunta": "¿Cuál es el libro más corto del Nuevo Testamento en versículos?",
-          "opciones": ["2 Juan", "3 Juan", "Filemón", "Judas"],
+          "opciones": [
+            "2 Juan",
+            "3 Juan",
+            "Filemón",
+            "Judas"
+          ],
           "respuesta": 0,
           "referencia": "2 Juan 13"
         },
         {
           "pregunta": "¿Qué rey mandó decapitar a Juan el Bautista?",
-          "opciones": ["Herodes Antipas", "Pilato", "Herodes el Grande", "Félix"],
+          "opciones": [
+            "Herodes Antipas",
+            "Pilato",
+            "Herodes el Grande",
+            "Félix"
+          ],
           "respuesta": 0,
           "referencia": "Marcos 6:27"
         },
         {
           "pregunta": "¿En qué ciudad apedrearon a Pablo y lo dieron por muerto?",
-          "opciones": ["Listra", "Derbe", "Iconio", "Antioquía"],
+          "opciones": [
+            "Listra",
+            "Derbe",
+            "Iconio",
+            "Antioquía"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 14:19"
         },
         {
           "pregunta": "¿Quién acompañó a Pablo y Bernabé en su primer viaje misionero?",
-          "opciones": ["Juan Marcos", "Silas", "Timoteo", "Tito"],
+          "opciones": [
+            "Juan Marcos",
+            "Silas",
+            "Timoteo",
+            "Tito"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 13:5"
         },
         {
           "pregunta": "¿Cuántas puertas tiene la ciudad santa descrita en Apocalipsis 21?",
-          "opciones": ["Seis", "Ocho", "Diez", "Doce"],
+          "opciones": [
+            "Seis",
+            "Ocho",
+            "Diez",
+            "Doce"
+          ],
           "respuesta": 3,
           "referencia": "Apocalipsis 21:12-13"
         },
         {
           "pregunta": "¿Quién escribió la carta de Santiago?",
-          "opciones": ["Santiago", "Pedro", "Juan", "Judas"],
+          "opciones": [
+            "Santiago",
+            "Pedro",
+            "Juan",
+            "Judas"
+          ],
           "respuesta": 0,
           "referencia": "Santiago 1:1"
         },
         {
           "pregunta": "¿Qué nombre hebreo significa «Dios con nosotros»?",
-          "opciones": ["Emanuel", "Elías", "Ebenezer", "Betel"],
+          "opciones": [
+            "Emanuel",
+            "Elías",
+            "Ebenezer",
+            "Betel"
+          ],
           "respuesta": 0,
           "referencia": "Mateo 1:23"
         },
         {
           "pregunta": "¿Cuál era el oficio de Lidia de Tiatira?",
-          "opciones": ["Vendedora de púrpura", "Panadera", "Costurera", "Tabernera"],
+          "opciones": [
+            "Vendedora de púrpura",
+            "Panadera",
+            "Costurera",
+            "Tabernera"
+          ],
           "respuesta": 0,
           "referencia": "Hechos 16:14"
         },
         {
           "pregunta": "¿En qué isla fue desterrado Juan?",
-          "opciones": ["Patmos", "Creta", "Chipre", "Malta"],
+          "opciones": [
+            "Patmos",
+            "Creta",
+            "Chipre",
+            "Malta"
+          ],
           "respuesta": 0,
           "referencia": "Apocalipsis 1:9"
         },
         {
           "pregunta": "¿Cuántos ángeles tocaron trompeta en Apocalipsis 8?",
-          "opciones": ["Cinco", "Seis", "Siete", "Doce"],
+          "opciones": [
+            "Cinco",
+            "Seis",
+            "Siete",
+            "Doce"
+          ],
           "respuesta": 2,
           "referencia": "Apocalipsis 8:2"
         },
         {
           "pregunta": "¿Cuáles fueron las últimas palabras de Jesús en la cruz?",
-          "opciones": ["Consumado es", "Todo está listo", "Dios es amor", "Paz a vosotros"],
+          "opciones": [
+            "Consumado es",
+            "Todo está listo",
+            "Dios es amor",
+            "Paz a vosotros"
+          ],
           "respuesta": 0,
           "referencia": "Juan 19:30"
+        },
+        {
+          "pregunta": "¿Qué mujer fue jueza y profetisa en Israel?",
+          "opciones": [
+            "Débora",
+            "Jael",
+            "Ester",
+            "Ana"
+          ],
+          "respuesta": 0,
+          "referencia": "Jueces 4:4"
+        },
+        {
+          "pregunta": "¿Qué rey de Judá reinaba cuando Nabucodonosor sitió Jerusalén?",
+          "opciones": [
+            "Joacim",
+            "Ezequías",
+            "Josías",
+            "Acaz"
+          ],
+          "respuesta": 0,
+          "referencia": "Daniel 1:1"
+        },
+        {
+          "pregunta": "¿A quién llamó Pablo «compañero de milicia» en su carta a Filemón?",
+          "opciones": [
+            "Arquipo",
+            "Apolo",
+            "Tíquico",
+            "Epafras"
+          ],
+          "respuesta": 0,
+          "referencia": "Filemón 1:2"
+        },
+        {
+          "pregunta": "¿Qué le dolía en el alma a Pablo al recorrer Atenas?",
+          "opciones": [
+            "La ciudad llena de ídolos",
+            "La falta de sinagogas",
+            "El comercio del puerto",
+            "La música de los teatros"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 17:16"
+        },
+        {
+          "pregunta": "¿Qué discípulos querían hacer descender fuego del cielo sobre una aldea de Samaria?",
+          "opciones": [
+            "Santiago y Juan",
+            "Pedro y Andrés",
+            "Tomás y Felipe",
+            "Mateo y Judas"
+          ],
+          "respuesta": 0,
+          "referencia": "Lucas 9:54"
+        },
+        {
+          "pregunta": "¿Qué rey de Judá hizo pasar a su hijo por fuego, según 2 Reyes?",
+          "opciones": [
+            "Acaz",
+            "Jotam",
+            "Uzías",
+            "Ezequías"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Reyes 16:3"
+        },
+        {
+          "pregunta": "¿Cómo se llamaba la única hija de Lea?",
+          "opciones": [
+            "Dina",
+            "Tamar",
+            "Raquel",
+            "Zilpa"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 30:21"
+        },
+        {
+          "pregunta": "¿De qué tribu era Saúl, el primer rey de Israel?",
+          "opciones": [
+            "Benjamín",
+            "Judá",
+            "Efraín",
+            "Leví"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Samuel 9:1-2"
+        },
+        {
+          "pregunta": "¿Quiénes fueron propuestos para ocupar el lugar de Judas Iscariote?",
+          "opciones": [
+            "José Barsabás y Matías",
+            "Pablo y Bernabé",
+            "Silas y Tito",
+            "Esteban y Felipe"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 1:23"
+        },
+        {
+          "pregunta": "¿A quién llamó Pablo «el médico amado»?",
+          "opciones": [
+            "Lucas",
+            "Demas",
+            "Filemón",
+            "Epafrodito"
+          ],
+          "respuesta": 0,
+          "referencia": "Colosenses 4:14"
+        },
+        {
+          "pregunta": "¿De quién se dice que su cabellera pesaba más de dos kilos?",
+          "opciones": [
+            "Absalón",
+            "Sansón",
+            "David",
+            "Joab"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Samuel 14:26"
+        },
+        {
+          "pregunta": "¿Qué nombre babilónico recibió Daniel?",
+          "opciones": [
+            "Beltsasar",
+            "Sadrac",
+            "Mesac",
+            "Abed-nego"
+          ],
+          "respuesta": 0,
+          "referencia": "Daniel 1:7"
+        },
+        {
+          "pregunta": "¿Cuántos capítulos tiene el libro de Nahúm?",
+          "opciones": [
+            "3",
+            "1",
+            "5",
+            "7"
+          ],
+          "respuesta": 0,
+          "referencia": "Nahúm"
+        },
+        {
+          "pregunta": "¿A qué lugar llevaron a Pablo en Atenas para exponer su enseñanza?",
+          "opciones": [
+            "El Areópago",
+            "El Coliseo",
+            "El santuario de Apolo",
+            "El puerto del Pireo"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 17:19"
+        },
+        {
+          "pregunta": "¿Cómo llamó Jacob al lugar donde soñó con la escalera que llegaba al cielo?",
+          "opciones": [
+            "Betel",
+            "Betuel",
+            "Siquem",
+            "Mamre"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 28:19"
+        },
+        {
+          "pregunta": "¿Cuántos años tenía Caleb cuando reclamó Hebrón a Josué?",
+          "opciones": [
+            "85",
+            "40",
+            "60",
+            "120"
+          ],
+          "respuesta": 0,
+          "referencia": "Josué 14:10"
+        },
+        {
+          "pregunta": "¿Qué parte de la Biblia tiene más libros: el Antiguo o el Nuevo Testamento?",
+          "opciones": [
+            "El Antiguo Testamento",
+            "El Nuevo Testamento",
+            "Los dos tienen igual número",
+            "Depende de la versión"
+          ],
+          "respuesta": 0,
+          "referencia": "La Biblia"
+        },
+        {
+          "pregunta": "¿Qué mujer de Tiatira, llamada profetisa, enseñaba a la iglesia a caer en inmoralidad?",
+          "opciones": [
+            "Jezabel",
+            "Dalila",
+            "Lidia",
+            "Priscila"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 2:20"
+        },
+        {
+          "pregunta": "¿Cuál es el versículo más largo de la Biblia?",
+          "opciones": [
+            "Ester 8:9",
+            "Salmo 119:43",
+            "Isaías 24:2",
+            "Lucas 1:1"
+          ],
+          "respuesta": 0,
+          "referencia": "Ester 8:9"
+        },
+        {
+          "pregunta": "¿Qué ciudades recibieron las cartas del Apocalipsis?",
+          "opciones": [
+            "Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea",
+            "Éfeso, Filipos, Pérgamo, Tiatira, Creta, Filadelfia y Laodicea",
+            "Éfeso, Macedonia, Pérgamo, Filipos, Tesalónica, Filadelfia y Laodicea",
+            "Roma, Corinto, Éfeso, Esmirna, Pérgamo, Sardis y Tiatira"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 1:11"
+        },
+        {
+          "pregunta": "¿En qué estado estaba Sísara cuando Jael lo hirió de muerte?",
+          "opciones": [
+            "Durmiendo",
+            "Luchando",
+            "Orando",
+            "Huyendo"
+          ],
+          "respuesta": 0,
+          "referencia": "Jueces 4:21"
+        },
+        {
+          "pregunta": "¿Quiénes creyeron en Pablo tras su discurso en el Areópago?",
+          "opciones": [
+            "Dionisio y Dámaris",
+            "Aquila y Priscila",
+            "Simón el mago y Safira",
+            "Cornelio y su casa"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 17:34"
+        },
+        {
+          "pregunta": "¿Qué jinete apareció al abrirse el cuarto sello?",
+          "opciones": [
+            "La Muerte, sobre un caballo amarillo",
+            "El jinete del caballo blanco",
+            "El jinete del caballo rojo",
+            "El jinete del caballo negro"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 6:7-8"
+        },
+        {
+          "pregunta": "¿Cuál es el único libro de la Biblia que termina con una pregunta?",
+          "opciones": [
+            "Jonás",
+            "Joel",
+            "Judas",
+            "Malaquías"
+          ],
+          "respuesta": 0,
+          "referencia": "Jonás 4:11"
+        },
+        {
+          "pregunta": "¿A qué rey le añadió Dios quince años de vida después de que oró?",
+          "opciones": [
+            "Ezequías",
+            "Enoc",
+            "Matusalén",
+            "Josías"
+          ],
+          "respuesta": 0,
+          "referencia": "Isaías 38:5"
+        },
+        {
+          "pregunta": "¿Qué le entregó el faraón a José al nombrarlo gobernador de Egipto?",
+          "opciones": [
+            "Su anillo oficial",
+            "Una corona de oro",
+            "Doce caballos",
+            "Un manto de púrpura"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 41:42"
+        },
+        {
+          "pregunta": "¿Quién era el padre de Saúl?",
+          "opciones": [
+            "Quis",
+            "Abiel",
+            "Zeror",
+            "Isaí"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Samuel 9:1"
+        },
+        {
+          "pregunta": "¿Cuántos versículos tiene el Salmo 119?",
+          "opciones": [
+            "176",
+            "150",
+            "200",
+            "100"
+          ],
+          "respuesta": 0,
+          "referencia": "Salmo 119"
+        },
+        {
+          "pregunta": "¿Por cuántas monedas de plata entregó Judas a Jesús?",
+          "opciones": [
+            "30",
+            "20",
+            "50",
+            "100"
+          ],
+          "respuesta": 0,
+          "referencia": "Mateo 26:15"
+        },
+        {
+          "pregunta": "¿Qué dos libros del Antiguo Testamento no mencionan la palabra «Dios»?",
+          "opciones": [
+            "Ester y Cantares",
+            "Hageo y Amós",
+            "Oseas y Eclesiastés",
+            "Rut y Lamentaciones"
+          ],
+          "respuesta": 0,
+          "referencia": "Ester; Cantares"
+        },
+        {
+          "pregunta": "¿Qué sucedió en el cielo al abrirse el séptimo sello?",
+          "opciones": [
+            "Hubo silencio por media hora",
+            "Se apagó el sol",
+            "Cayó granizo de fuego",
+            "Se abrió el pozo del abismo"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 8:1"
+        },
+        {
+          "pregunta": "¿Durante el reinado de qué reyes profetizó Oseas?",
+          "opciones": [
+            "Uzías, Jotán, Acaz, Ezequías y Jeroboán",
+            "Saúl, David y Salomón",
+            "Josías, Joacaz y Ocozías",
+            "Acab, Joram y Jehú"
+          ],
+          "respuesta": 0,
+          "referencia": "Oseas 1:1"
+        },
+        {
+          "pregunta": "¿Cuántos años vivió Noé después del diluvio?",
+          "opciones": [
+            "350",
+            "100",
+            "7",
+            "120"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 9:28"
+        },
+        {
+          "pregunta": "¿Quién era el jefe de los publicanos de Jericó?",
+          "opciones": [
+            "Zaqueo",
+            "Zacarías",
+            "Zebedeo",
+            "Bartimeo"
+          ],
+          "respuesta": 0,
+          "referencia": "Lucas 19:2"
+        },
+        {
+          "pregunta": "¿Cuántos capítulos tiene el libro de Joel?",
+          "opciones": [
+            "3",
+            "1",
+            "5",
+            "7"
+          ],
+          "respuesta": 0,
+          "referencia": "Joel"
+        },
+        {
+          "pregunta": "¿Cómo se describe la bestia que subía de la tierra en Apocalipsis 13?",
+          "opciones": [
+            "Dos cuernos como de cordero, pero hablaba como dragón",
+            "Diez cuernos con coronas y siete cabezas",
+            "Siete cuernos y fuego saliendo de su lengua",
+            "Un león con alas de águila"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 13:11"
+        },
+        {
+          "pregunta": "¿Qué nombres de dioses dieron los de Listra a Bernabé y a Pablo?",
+          "opciones": [
+            "Júpiter a Bernabé y Mercurio a Pablo",
+            "Mercurio a Bernabé y Júpiter a Pablo",
+            "Apolo a Bernabé y Marte a Pablo",
+            "Neptuno a los dos"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 14:12"
+        },
+        {
+          "pregunta": "¿Qué rey de Salem era también sacerdote y bendijo a Abraham?",
+          "opciones": [
+            "Melquisedec",
+            "Abimelec",
+            "Bera",
+            "Sem"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 14:18"
+        },
+        {
+          "pregunta": "¿Cuál es el libro más corto de la Biblia?",
+          "opciones": [
+            "2 Juan",
+            "3 Juan",
+            "Judas",
+            "Abdías"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Juan 1"
+        },
+        {
+          "pregunta": "¿Bajo qué rey de Judá profetizó Sofonías?",
+          "opciones": [
+            "Josías",
+            "Acab",
+            "Acaz",
+            "Manasés"
+          ],
+          "respuesta": 0,
+          "referencia": "Sofonías 1:1"
+        },
+        {
+          "pregunta": "¿Qué mujer acogió a Sísara y luego lo mató?",
+          "opciones": [
+            "Jael",
+            "Débora",
+            "Ester",
+            "Rut"
+          ],
+          "respuesta": 0,
+          "referencia": "Jueces 4:18-21"
+        },
+        {
+          "pregunta": "¿Cuántos carros de hierro tenía Jabín, rey de Hazor?",
+          "opciones": [
+            "900",
+            "300",
+            "100",
+            "600"
+          ],
+          "respuesta": 0,
+          "referencia": "Jueces 4:2"
+        },
+        {
+          "pregunta": "¿Qué apodo dio Jesús a Santiago y a Juan?",
+          "opciones": [
+            "Boanerges, hijos del trueno",
+            "Pescadores de hombres",
+            "Hijos de la luz",
+            "Columnas de la fe"
+          ],
+          "respuesta": 0,
+          "referencia": "Marcos 3:17"
+        },
+        {
+          "pregunta": "¿Cuántos jinetes se presentan al abrirse los primeros cuatro sellos?",
+          "opciones": [
+            "4",
+            "7",
+            "5",
+            "3"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 6:1-8"
+        },
+        {
+          "pregunta": "¿Cómo se clasifica el libro de Hechos?",
+          "opciones": [
+            "Histórico",
+            "Profético",
+            "Poético",
+            "Legal"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos"
+        },
+        {
+          "pregunta": "¿Quién escribió la epístola de Judas?",
+          "opciones": [
+            "Judas, hermano de Jacobo",
+            "Judas Iscariote",
+            "Juan el evangelista",
+            "Judas Tadeo, el apóstol"
+          ],
+          "respuesta": 0,
+          "referencia": "Judas 1:1"
+        },
+        {
+          "pregunta": "¿Qué dos hombres naufragaron en la fe, según Pablo?",
+          "opciones": [
+            "Himeneo y Alejandro",
+            "Janes y Jambres",
+            "Silas y Bernabé",
+            "Demas y Fileto"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Timoteo 1:19-20"
+        },
+        {
+          "pregunta": "¿Por el cuerpo de quién disputaron el arcángel Miguel y el diablo?",
+          "opciones": [
+            "Moisés",
+            "Eliseo",
+            "Jesús",
+            "Enoc"
+          ],
+          "respuesta": 0,
+          "referencia": "Judas 1:9"
+        },
+        {
+          "pregunta": "¿Qué discípulo estaba junto a la cruz con la madre de Jesús?",
+          "opciones": [
+            "Juan",
+            "Pedro",
+            "Tomás",
+            "Andrés"
+          ],
+          "respuesta": 0,
+          "referencia": "Juan 19:26-27"
+        },
+        {
+          "pregunta": "¿Cuántos años vivió Adán?",
+          "opciones": [
+            "930",
+            "1000",
+            "500",
+            "969"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 5:5"
+        },
+        {
+          "pregunta": "¿A qué ciudad fue Pablo después de Atenas?",
+          "opciones": [
+            "Corinto",
+            "Roma",
+            "Tesalónica",
+            "Éfeso"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 18:1"
+        },
+        {
+          "pregunta": "¿Qué animal mordió a Pablo en la isla de Malta?",
+          "opciones": [
+            "Una víbora",
+            "Un escorpión",
+            "Un lagarto",
+            "Una serpiente marina"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 28:3"
+        },
+        {
+          "pregunta": "¿En qué día de la creación hizo Dios el sol, la luna y las estrellas?",
+          "opciones": [
+            "El cuarto",
+            "El primero",
+            "El tercero",
+            "El sexto"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 1:14-19"
+        },
+        {
+          "pregunta": "¿De qué materiales era la estatua del sueño de Nabucodonosor?",
+          "opciones": [
+            "Oro, plata, bronce, hierro y barro",
+            "Toda de oro",
+            "Oro, plata, bronce y ónice",
+            "Hierro, barro y piedra"
+          ],
+          "respuesta": 0,
+          "referencia": "Daniel 2:32-35"
+        },
+        {
+          "pregunta": "¿Qué pueblo examinaba las Escrituras cada día para verificar lo que oía?",
+          "opciones": [
+            "Los bereanos",
+            "Los tesalonicenses",
+            "Los atenienses",
+            "Los corintios"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 17:11"
+        },
+        {
+          "pregunta": "¿Qué dos parejas de discípulos eran hermanos?",
+          "opciones": [
+            "Pedro y Andrés; Santiago y Juan",
+            "Santiago y Juan; Tomás y Mateo",
+            "Pedro y Andrés; Tomás y Mateo",
+            "Felipe y Bartolomé; Judas y Tadeo"
+          ],
+          "respuesta": 0,
+          "referencia": "Mateo 10:2-4"
+        },
+        {
+          "pregunta": "¿Qué grupo juró no comer ni beber hasta matar a Pablo?",
+          "opciones": [
+            "Un grupo de judíos",
+            "Un grupo de griegos",
+            "Un grupo de romanos",
+            "Los soldados de la guarnición"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 23:12-14"
+        },
+        {
+          "pregunta": "¿A quién llamó Jesús «verdadero israelita, en quien no hay engaño»?",
+          "opciones": [
+            "Natanael",
+            "Pablo",
+            "Pedro",
+            "Felipe"
+          ],
+          "respuesta": 0,
+          "referencia": "Juan 1:47"
+        },
+        {
+          "pregunta": "¿De qué se alimentaba Juan el Bautista?",
+          "opciones": [
+            "Langostas y miel silvestre",
+            "Pescado y pan",
+            "Frutos secos y leche",
+            "Hierbas del desierto"
+          ],
+          "respuesta": 0,
+          "referencia": "Mateo 3:4"
+        },
+        {
+          "pregunta": "¿A qué futuro rey le anunciaron el reinado mientras buscaba las burras de su padre?",
+          "opciones": [
+            "Saúl",
+            "David",
+            "Salomón",
+            "Absalón"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Samuel 9:3-17"
+        },
+        {
+          "pregunta": "¿Cuántas copas del furor de Dios se derraman en Apocalipsis 16?",
+          "opciones": [
+            "7",
+            "12",
+            "6",
+            "10"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 16:1"
+        },
+        {
+          "pregunta": "¿Cuántas cestas sobraron tras alimentar a cuatro mil personas?",
+          "opciones": [
+            "7",
+            "5",
+            "12",
+            "3"
+          ],
+          "respuesta": 0,
+          "referencia": "Mateo 15:37"
+        },
+        {
+          "pregunta": "¿Quién subió al cielo en un carro de fuego?",
+          "opciones": [
+            "Elías",
+            "Enoc",
+            "Eliseo",
+            "Moisés"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Reyes 2:11"
+        },
+        {
+          "pregunta": "¿Qué instrumentos usó Gedeón contra los madianitas?",
+          "opciones": [
+            "Trompetas, cántaros y antorchas",
+            "Espadas, escudos y lanzas",
+            "Arcos y flechas",
+            "Carros de hierro"
+          ],
+          "respuesta": 0,
+          "referencia": "Jueces 7:16"
+        },
+        {
+          "pregunta": "¿Quién cantaba con Pablo en la cárcel de Filipos?",
+          "opciones": [
+            "Silas",
+            "Pedro",
+            "Juan",
+            "Bernabé"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 16:25"
+        },
+        {
+          "pregunta": "¿En qué isla escribió Juan el Apocalipsis?",
+          "opciones": [
+            "Patmos",
+            "Creta",
+            "Malta",
+            "Chipre"
+          ],
+          "respuesta": 0,
+          "referencia": "Apocalipsis 1:9"
+        },
+        {
+          "pregunta": "¿Quién danzó delante del arca cuando la llevaban a Jerusalén?",
+          "opciones": [
+            "David",
+            "Salomón",
+            "Saúl",
+            "Samuel"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Samuel 6:14"
+        },
+        {
+          "pregunta": "¿Qué discípulo cortó la oreja del siervo del sumo sacerdote?",
+          "opciones": [
+            "Pedro",
+            "Juan",
+            "Santiago",
+            "Judas"
+          ],
+          "respuesta": 0,
+          "referencia": "Juan 18:10"
+        },
+        {
+          "pregunta": "¿Cuál es el libro más corto del Antiguo Testamento?",
+          "opciones": [
+            "Abdías",
+            "Amós",
+            "Joel",
+            "Nahúm"
+          ],
+          "respuesta": 0,
+          "referencia": "Abdías"
+        },
+        {
+          "pregunta": "¿Qué animales enfrentó David como pastor de ovejas?",
+          "opciones": [
+            "León y oso",
+            "Serpiente y lobo",
+            "Cobra y lobo",
+            "Leopardo y chacal"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Samuel 17:34-37"
+        },
+        {
+          "pregunta": "¿En qué día descendió el Espíritu Santo sobre los discípulos?",
+          "opciones": [
+            "Pentecostés",
+            "Pascua",
+            "Tabernáculos",
+            "Purim"
+          ],
+          "respuesta": 0,
+          "referencia": "Hechos 2:1-4"
+        },
+        {
+          "pregunta": "¿Quién habló con Balaam cuando iba a maldecir a Israel?",
+          "opciones": [
+            "Su burra",
+            "Un ángel",
+            "Un demonio",
+            "Josué"
+          ],
+          "respuesta": 0,
+          "referencia": "Números 22:28"
+        },
+        {
+          "pregunta": "¿Cómo se llamaban la madre y la abuela de Timoteo?",
+          "opciones": [
+            "Eunice y Loida",
+            "Sara y Raquel",
+            "María y Elisabet",
+            "Priscila y Febe"
+          ],
+          "respuesta": 0,
+          "referencia": "2 Timoteo 1:5"
+        },
+        {
+          "pregunta": "¿De quién era sobrino Lot?",
+          "opciones": [
+            "De Abraham",
+            "De Moisés",
+            "De Saúl",
+            "De Noé"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 12:5"
+        },
+        {
+          "pregunta": "¿Cómo se llamaba la esposa de Moisés?",
+          "opciones": [
+            "Séfora",
+            "Débora",
+            "María",
+            "Raquel"
+          ],
+          "respuesta": 0,
+          "referencia": "Éxodo 2:21"
+        },
+        {
+          "pregunta": "¿Qué libros se atribuyen a Salomón por sus encabezados?",
+          "opciones": [
+            "Proverbios y Eclesiastés",
+            "Salmos y Lamentaciones",
+            "Isaías y Jeremías",
+            "Job y Cantares"
+          ],
+          "respuesta": 0,
+          "referencia": "Proverbios 1:1; Eclesiastés 1:1"
+        },
+        {
+          "pregunta": "¿Qué evangelios narran el nacimiento de Jesús?",
+          "opciones": [
+            "Mateo y Lucas",
+            "Marcos y Juan",
+            "Mateo y Marcos",
+            "Lucas y Juan"
+          ],
+          "respuesta": 0,
+          "referencia": "Mateo 1-2; Lucas 2"
+        },
+        {
+          "pregunta": "¿Quién era el hermano de Jacob?",
+          "opciones": [
+            "Esaú",
+            "Aarón",
+            "Set",
+            "Ismael"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 25:25-27"
+        },
+        {
+          "pregunta": "¿Quién saltó de alegría en el vientre de su madre al oír el saludo de María?",
+          "opciones": [
+            "Juan el Bautista",
+            "Jesús",
+            "Isaac",
+            "Samuel"
+          ],
+          "respuesta": 0,
+          "referencia": "Lucas 1:44"
+        },
+        {
+          "pregunta": "¿Cuál es el último libro del Antiguo Testamento?",
+          "opciones": [
+            "Malaquías",
+            "Zacarías",
+            "Miqueas",
+            "Hageo"
+          ],
+          "respuesta": 0,
+          "referencia": "Malaquías"
+        },
+        {
+          "pregunta": "¿Qué rey mandó echar a Daniel al foso de los leones?",
+          "opciones": [
+            "Darío",
+            "Ciro",
+            "Saúl",
+            "Belsasar"
+          ],
+          "respuesta": 0,
+          "referencia": "Daniel 6:16"
+        },
+        {
+          "pregunta": "¿Cuántos libros tiene la Biblia protestante?",
+          "opciones": [
+            "66",
+            "63",
+            "65",
+            "72"
+          ],
+          "respuesta": 0,
+          "referencia": "La Biblia"
+        },
+        {
+          "pregunta": "¿Cuántas veces llamó Dios a Samuel antes de que respondiera «Habla, que tu siervo escucha»?",
+          "opciones": [
+            "Cuatro",
+            "Dos",
+            "Tres",
+            "Siete"
+          ],
+          "respuesta": 0,
+          "referencia": "1 Samuel 3:4-10"
+        },
+        {
+          "pregunta": "¿Quiénes eran los hijos de Noé?",
+          "opciones": [
+            "Sem, Cam y Jafet",
+            "Set, Cam y Jafet",
+            "Sem, Cam y José",
+            "Sem, Judá y Jafet"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 5:32"
+        },
+        {
+          "pregunta": "¿Cuántos años vivió Matusalén?",
+          "opciones": [
+            "969",
+            "864",
+            "933",
+            "930"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 5:27"
+        },
+        {
+          "pregunta": "¿A quién de ellos no se le cambió el nombre en la Biblia?",
+          "opciones": [
+            "David",
+            "Pedro",
+            "Jacob",
+            "Saúl"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 32:28; Juan 1:42; Hechos 13:9"
+        },
+        {
+          "pregunta": "¿Qué ciudad fundó Caín?",
+          "opciones": [
+            "Enoc",
+            "Sodoma",
+            "Canaán",
+            "Babel"
+          ],
+          "respuesta": 0,
+          "referencia": "Génesis 4:16-17"
+        },
+        {
+          "pregunta": "¿Cómo se llamaban los hermanos de Moisés?",
+          "opciones": [
+            "Aarón y Miriam",
+            "Aarón y Caleb",
+            "Josué y Caleb",
+            "Aarón y Josué"
+          ],
+          "respuesta": 0,
+          "referencia": "Éxodo 6:20; 15:20"
+        },
+        {
+          "pregunta": "¿Cuál es el capítulo más largo y cuál el más corto de la Biblia?",
+          "opciones": [
+            "Salmo 119 y Salmo 117",
+            "Isaías 66 y Salmo 2",
+            "Salmo 150 y Judas 1",
+            "Ester 8 y Salmo 23"
+          ],
+          "respuesta": 0,
+          "referencia": "Salmos"
         }
       ]
     }
