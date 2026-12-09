@@ -1,6 +1,6 @@
 {
   "titulo": "Trivia bíblica",
-  "preguntasPorRonda": 7,
+  "preguntasPorRonda": 15,
   "segundosPorPregunta": 10,
   "medallas": {
     "oro": 1,
