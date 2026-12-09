@@ -1,10 +1,50 @@
-﻿{
-  "name": "Generación de Honra",
+{
+  "name": "Iglesia Generación de Honra | Querétaro",
   "short_name": "Generación de Honra",
+  "description": "Iglesia Generación de Honra, Querétaro. Palabra, videos, en vivo y la Biblia en un año.",
+  "lang": "es-MX",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0c0c0e",
+  "orientation": "portrait-primary",
   "theme_color": "#0c0c0e",
-  "icons": []
+  "background_color": "#0c0c0e",
+  "categories": ["lifestyle", "education", "religion"],
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Biblia en un año",
+      "short_name": "Biblia",
+      "description": "Abre el lector de la Biblia Reina Valera 1960",
+      "url": "./#lectura",
+      "icons": [{ "src": "img/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "En vivo",
+      "short_name": "En vivo",
+      "description": "Conéctate con nosotros en vivo",
+      "url": "./#vivo",
+      "icons": [{ "src": "img/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
 }

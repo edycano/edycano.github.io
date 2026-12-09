@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "fuente": "Audio Biblia NTV dramatizada",
+  "nota": "Audio completo por libro. En local se usa el archivo descargado; en la web se reproduce desde GitHub Releases.",
+  "release": "audiolibros-ntv-v1",
+  "libros": [
+    { "indice": 0,  "nombre": "Génesis",       "archivo": "audio/libros/01-genesis.m4a",       "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/01-genesis.m4a",       "segundos": 18481 },
+    { "indice": 1,  "nombre": "Éxodo",         "archivo": "audio/libros/02-exodo.m4a",         "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/02-exodo.m4a",         "segundos": 15829 },
+    { "indice": 2,  "nombre": "Levítico",      "archivo": "audio/libros/03-levitico.m4a",      "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/03-levitico.m4a",      "segundos": 10946 },
+    { "indice": 3,  "nombre": "Números",       "archivo": "audio/libros/04-numeros.m4a",       "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/04-numeros.m4a",       "segundos": 14760 },
+    { "indice": 4,  "nombre": "Deuteronomio",  "archivo": "audio/libros/05-deuteronomio.m4a",  "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/05-deuteronomio.m4a",  "segundos": 13360 },
+    { "indice": 5,  "nombre": "Josué",         "archivo": "audio/libros/06-josue.m4a",         "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/06-josue.m4a",         "segundos": 7987 },
+    { "indice": 6,  "nombre": "Jueces",        "archivo": "audio/libros/07-jueces.m4a",        "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/07-jueces.m4a",        "segundos": 7833 },
+    { "indice": 7,  "nombre": "Rut",           "archivo": "audio/libros/08-rut.m4a",           "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/08-rut.m4a",           "segundos": 1209 },
+    { "indice": 8,  "nombre": "1 Samuel",      "archivo": "audio/libros/09-1-samuel.m4a",      "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/09-1-samuel.m4a",      "segundos": 10519 },
+    { "indice": 9,  "nombre": "2 Samuel",      "archivo": "audio/libros/10-2-samuel.m4a",      "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/10-2-samuel.m4a",      "segundos": 8708 },
+    { "indice": 10, "nombre": "1 Reyes",       "archivo": "audio/libros/11-1-reyes.m4a",       "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/11-1-reyes.m4a",       "segundos": 10397 },
+    { "indice": 11, "nombre": "2 Reyes",       "archivo": "audio/libros/12-2-reyes.m4a",       "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/12-2-reyes.m4a",       "segundos": 10194 },
+    { "indice": 12, "nombre": "1 Crónicas",    "archivo": "audio/libros/13-1-cronicas.m4a",    "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/13-1-cronicas.m4a",    "segundos": 10988 },
+    { "indice": 13, "nombre": "2 Crónicas",    "archivo": "audio/libros/14-2-cronicas.m4a",    "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/14-2-cronicas.m4a",    "segundos": 13024 },
+    { "indice": 14, "nombre": "Esdras",        "archivo": "audio/libros/15-esdras.m4a",        "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/15-esdras.m4a",        "segundos": 3239 },
+    { "indice": 19, "nombre": "Proverbios",    "archivo": "audio/libros/20-proverbios.m4a",    "url": "https://github.com/edycano/generacion-de-honra-audio/releases/download/audiolibros-ntv-v1/20-proverbios.m4a",    "segundos": 7907 }
+  ]
+}
